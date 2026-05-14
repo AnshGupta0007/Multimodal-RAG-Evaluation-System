@@ -1,0 +1,91 @@
+GENERAL KNOWLEDGE — URBAN ENVIRONMENTS, INFRASTRUCTURE, AND SAFETY
+===================================================================
+
+SECTION 1: URBAN STREET DESIGN
+---------------------------------
+Modern urban streets are designed with multiple users in mind: motorists,
+cyclists, pedestrians, and public transit. Key components include:
+
+  Sidewalks: Raised pathways separated from vehicular traffic, typically
+  1.5–3 metres wide. Curb cuts provide wheelchair accessibility.
+
+  Bike Lanes: Dedicated lanes marked with bicycle symbols and painted
+  lines. Protected bike lanes have physical barriers from vehicle traffic.
+
+  Crosswalks: Marked pedestrian crossing zones, often with tactile paving
+  for the visually impaired. Push-button or automatic signals control timing.
+
+  Traffic Calming Measures: Speed bumps, raised intersections, chicanes,
+  and roundabouts designed to reduce vehicle speed in residential areas.
+
+  Street Lighting: Essential for night-time safety. LED street lights have
+  reduced energy consumption by 50–70% compared to older sodium bulbs.
+
+SECTION 2: COMMON URBAN HAZARDS
+---------------------------------
+  Wet Pavements: Rain reduces friction; braking distances increase by 2×.
+  Ice and Snow: Extremely slippery conditions; reduce speed by 50%.
+  Construction Zones: Reduced lanes, workers on road, uneven surfaces.
+  Parked Car Doors: The "door zone" is a major hazard for cyclists.
+  Blind Spots: Large vehicles have blind spots on all four sides.
+  Unmarked Intersections: Yield to the vehicle on the right.
+
+SECTION 3: PERSONAL PROTECTIVE EQUIPMENT IN CONSTRUCTION
+----------------------------------------------------------
+Workers in construction zones must wear:
+  - Hard hat (ANSI Class E for electrical protection)
+  - High-visibility vest (Class 2 or 3 depending on proximity to traffic)
+  - Steel-toed safety boots
+  - Safety glasses or goggles
+  - Hearing protection near heavy machinery
+  - Gloves appropriate for the task
+
+SECTION 4: ENVIRONMENTAL HAZARDS
+----------------------------------
+Air Quality Index (AQI) categories:
+  0–50:   Good — minimal risk
+  51–100: Moderate — sensitive groups should limit outdoor exposure
+  101–150: Unhealthy for Sensitive Groups
+  151–200: Unhealthy — everyone should limit prolonged outdoor exertion
+  201+:   Very Unhealthy / Hazardous — avoid outdoor activities
+
+Flood Risk: Buildings in flood plains require specific construction methods.
+During flooding: avoid walking in moving water (6 inches can knock you over),
+do not drive through flooded roads, and move to higher ground.
+
+SECTION 5: FIRST AID ESSENTIALS
+---------------------------------
+  CPR: 30 chest compressions followed by 2 rescue breaths; rate of 100–120/min.
+  Bleeding: Apply direct pressure with a clean cloth; elevate the wound.
+  Burns: Cool running water for at least 20 minutes; do not use ice.
+  Fractures: Immobilise the injured area; do not try to realign the bone.
+  Choking: Perform abdominal thrusts (Heimlich manoeuvre) for adults.
+
+AED Operation:
+  1. Power on the device.
+  2. Attach pads to the chest as shown in diagrams.
+  3. Follow voice/visual instructions.
+  4. Ensure no one is touching the patient before shock delivery.
+
+SECTION 6: INFRASTRUCTURE INSPECTION AND MAINTENANCE
+------------------------------------------------------
+Bridges and overpasses are rated by load-bearing capacity. Vehicles exceeding
+posted weight limits are prohibited. Visual inspection of bridges should
+identify: surface cracking, spalling concrete, exposed rebar, corrosion,
+and settlement. Annual inspections are mandated by law in most jurisdictions.
+
+Road surface conditions are assessed using the Pavement Condition Index (PCI):
+  70–100: Good to Excellent
+  40–70:  Fair
+  0–40:   Poor to Very Poor (requires immediate attention)
+
+SECTION 7: SURVEILLANCE AND SECURITY
+--------------------------------------
+Urban CCTV cameras are deployed for:
+  - Traffic monitoring and incident detection
+  - Crime deterrence and investigation
+  - Crowd management at events
+  - Infrastructure protection
+
+Cameras are typically placed at intersections, pedestrian crossings, transit
+hubs, and public spaces. Data retention varies by jurisdiction (commonly 30–90 days).

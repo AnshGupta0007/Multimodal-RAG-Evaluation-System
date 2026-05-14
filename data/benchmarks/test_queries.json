@@ -1,0 +1,82 @@
+[
+  {
+    "id": "q001",
+    "query": "What are the speed limits in school zones?",
+    "expected_answer_keywords": ["15 mph", "25 km/h", "school", "children"],
+    "relevant_document": "traffic_rules.txt",
+    "difficulty": "easy",
+    "tags": ["traffic", "speed"]
+  },
+  {
+    "id": "q002",
+    "query": "What safety risks are present when walking near construction zones?",
+    "expected_answer_keywords": ["PPE", "hard hat", "high-visibility", "uneven", "workers"],
+    "relevant_document": "safety_guidelines.txt",
+    "difficulty": "medium",
+    "tags": ["construction", "pedestrian", "safety"]
+  },
+  {
+    "id": "q003",
+    "query": "What should drivers do when they approach an emergency vehicle with flashing lights?",
+    "expected_answer_keywords": ["pull over", "right edge", "stop", "500 feet", "Move Over"],
+    "relevant_document": "traffic_rules.txt",
+    "difficulty": "easy",
+    "tags": ["traffic", "emergency"]
+  },
+  {
+    "id": "q004",
+    "query": "How should chemicals be stored safely in a workplace?",
+    "expected_answer_keywords": ["labels", "SDS", "PPE", "incompatible", "separate"],
+    "relevant_document": "safety_guidelines.txt",
+    "difficulty": "medium",
+    "tags": ["chemicals", "workplace"]
+  },
+  {
+    "id": "q005",
+    "query": "Describe the AQI levels and when outdoor activities should be avoided.",
+    "expected_answer_keywords": ["AQI", "0-50", "Good", "150", "Unhealthy", "outdoor"],
+    "relevant_document": "general_knowledge.txt",
+    "difficulty": "medium",
+    "tags": ["environment", "health"]
+  },
+  {
+    "id": "q006",
+    "query": "What are the legal blood alcohol limits for commercial drivers?",
+    "expected_answer_keywords": ["0.04", "commercial", "BAC", "blood alcohol"],
+    "relevant_document": "traffic_rules.txt",
+    "difficulty": "easy",
+    "tags": ["traffic", "alcohol", "law"]
+  },
+  {
+    "id": "q007",
+    "query": "What are the fire safety requirements for commercial buildings?",
+    "expected_answer_keywords": ["fire exits", "extinguishers", "75 feet", "smoke detectors", "drills"],
+    "relevant_document": "safety_guidelines.txt",
+    "difficulty": "medium",
+    "tags": ["fire", "building", "safety"]
+  },
+  {
+    "id": "q008",
+    "query": "How should you perform CPR on an adult?",
+    "expected_answer_keywords": ["30", "chest compressions", "2 rescue breaths", "100-120"],
+    "relevant_document": "general_knowledge.txt",
+    "difficulty": "easy",
+    "tags": ["first_aid", "CPR"]
+  },
+  {
+    "id": "q009",
+    "query": "What is the Pavement Condition Index and how are poor roads classified?",
+    "expected_answer_keywords": ["PCI", "0-40", "Poor", "bridge", "inspection"],
+    "relevant_document": "general_knowledge.txt",
+    "difficulty": "hard",
+    "tags": ["infrastructure", "roads"]
+  },
+  {
+    "id": "q010",
+    "query": "What rules apply to cyclists regarding traffic lights and bike lanes?",
+    "expected_answer_keywords": ["same direction", "bike lanes", "signals", "stop signs", "helmet"],
+    "relevant_document": "traffic_rules.txt",
+    "difficulty": "medium",
+    "tags": ["cyclist", "traffic", "rules"]
+  }
+]
